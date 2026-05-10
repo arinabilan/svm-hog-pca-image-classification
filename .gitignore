@@ -136,6 +136,9 @@ celerybeat.pid
 *.aof
 *.pid
 
+# png de la raiz
+*.png
+
 # RabbitMQ
 mnesia/
 rabbitmq/
@@ -216,3 +219,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignorar carpetas de datos
+training_set/
+valid_set/
+*.jpg
+*.png
