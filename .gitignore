@@ -137,7 +137,7 @@ celerybeat.pid
 *.pid
 
 # png de la raiz
-*.png
+# *.png
 
 # RabbitMQ
 mnesia/
@@ -223,5 +223,5 @@ __marimo__/
 # Ignorar carpetas de datos
 training_set/
 valid_set/
-*.jpg
-*.png
+# *.jpg
+# *.png
